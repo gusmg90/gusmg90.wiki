@@ -1,0 +1,1 @@
+arquitectura de la app
