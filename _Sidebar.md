@@ -2,8 +2,8 @@
 
 Aquí tiene el acceso directo a todas las secciones principales
 
-[Proyecto] (./Proyecto)
+[Proyecto](./Proyecto)
 
-[Arquitectura] (./Arquitectura)
+[Arquitectura](./Arquitectura)
 
-[Documentación] (./Documentación)
+[Documentación](./Documentación)
